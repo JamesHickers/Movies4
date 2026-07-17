@@ -1,4 +1,4 @@
-const API_KEY = 'f305b99acf35fac4288303dfe41169d9';
+const API_KEY = 'API key here';
   let currentMode = 'movie', activeId = null, currentS = 1, currentE = 1, currentPage = 1, totalPages = 1;
   let userData = { pfp: '', name: 'GUEST', history: [] };
   let streamingSources = [];
